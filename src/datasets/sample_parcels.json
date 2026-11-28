@@ -1,0 +1,20 @@
+{
+  "truck_capacity": 20,
+  "depot": "Depot",
+  "graph": {
+    "Depot": [["Sector_14", 4], ["Sector_29", 6]],
+    "Sector_14": [["Depot", 4], ["Sector_29", 3], ["Cyber_Hub", 7]],
+    "Sector_29": [["Depot", 6], ["Sector_14", 3], ["Sohna_Road", 5], ["Golf_Course", 6]],
+    "Cyber_Hub": [["Sector_14", 7], ["Golf_Course", 4]],
+    "Golf_Course": [["Cyber_Hub", 4], ["Sector_29", 6], ["Sohna_Road", 3]],
+    "Sohna_Road": [["Sector_29", 5], ["Golf_Course", 3]]
+  },
+  "parcels": [
+    {"id": "P101", "destination": "Cyber_Hub", "weight": 6, "value": 500, "priority": 1, "deadline": 2},
+    {"id": "P102", "destination": "Sector_14", "weight": 4, "value": 300, "priority": 2, "deadline": 5},
+    {"id": "P103", "destination": "Golf_Course", "weight": 8, "value": 700, "priority": 1, "deadline": 3},
+    {"id": "P104", "destination": "Sohna_Road", "weight": 5, "value": 420, "priority": 2, "deadline": 4},
+    {"id": "P105", "destination": "Sector_29", "weight": 7, "value": 480, "priority": 3, "deadline": 8},
+    {"id": "P106", "destination": "Cyber_Hub", "weight": 3, "value": 280, "priority": 1, "deadline": 1}
+  ]
+}
